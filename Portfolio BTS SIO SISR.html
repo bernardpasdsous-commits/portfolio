@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maitre – Portfolio BTS SIO SISR</title>
+<style>
+:root{--bg:#f7f7f4;--card:#fff;--text:#1b1d21;--muted:#5d636d;--accent:#2f5bea;--line:#e3e4e0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101216;--card:#181b21;--text:#eceef2;--muted:#9aa1ad;--accent:#7b9bff;--line:#262a32;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101216;--card:#181b21;--text:#eceef2;--muted:#9aa1ad;--accent:#7b9bff;--line:#262a32;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav{max-width:960px;margin:auto;padding:14px 20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav strong{margin-right:auto}
+nav a{color:var(--muted);text-decoration:none;font-size:.92rem}
+nav a:hover{color:var(--accent)}
+nav button{background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:4px 10px;cursor:pointer}
+main{max-width:960px;margin:auto;padding:0 20px 60px}
+section{padding:56px 0 8px}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.15;margin:0 0 12px}
+h2{font-size:1.5rem;margin:0 0 20px}
+h2::after{content:"";display:block;width:40px;height:3px;background:var(--accent);margin-top:8px;border-radius:2px}
+.hero{padding-top:80px}
+.hero p{color:var(--muted);max-width:620px;font-size:1.1rem}
+.btn{display:inline-block;margin:8px 10px 0 0;padding:10px 18px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.btn.alt{background:none;color:var(--text);border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card p{margin:0 0 10px;color:var(--muted);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:.78rem;padding:2px 9px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+.todo{color:var(--accent);font-style:italic}
+ul.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+ul.tl li{padding:0 0 18px 18px;position:relative}
+ul.tl li::before{content:"";position:absolute;left:-6px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+ul.tl small{color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:30px 20px}
+</style>
+</head>
+<body>
+<header><nav>
+<strong>Maitre</strong>
+<a href="#apropos">À propos</a><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#parcours">Parcours</a><a href="#veille">Veille</a><a href="#contact">Contact</a>
+<button id="theme" aria-label="Changer de thème">◐</button>
+</nav></header>
+
+<main>
+<section class="hero" id="top">
+<h1>Étudiant en BTS SIO option SISR, en alternance.</h1>
+<p>Je me forme à l’administration des systèmes et des réseaux : virtualisation, Active Directory, sécurité et support utilisateurs. Vous trouverez ici mes réalisations et mon parcours.</p>
+<a class="btn" href="#projets">Voir mes projets</a><a class="btn alt" href="#contact">Me contacter</a>
+</section>
+
+<section id="apropos">
+<h2>À propos</h2>
+<p><span class="todo">[Deux ou trois phrases : qui tu es, ce qui t’attire dans l’informatique, ce que tu cherches après le BTS (poursuite d’études, emploi).]</span></p>
+</section>
+
+<section id="competences">
+<h2>Compétences</h2>
+<div class="grid">
+<div class="card"><h3>Systèmes</h3><div class="tags"><span class="tag">Windows Server</span><span class="tag">Active Directory</span><span class="tag">GPO</span><span class="tag">Debian</span><span class="tag">Proxmox</span></div></div>
+<div class="card"><h3>Réseaux</h3><div class="tags"><span class="tag">pfSense</span><span class="tag">VLAN</span><span class="tag">DHCP / DNS</span><span class="tag">NAT</span><span class="tag">Cisco Packet Tracer</span></div></div>
+<div class="card"><h3>Services &amp; support</h3><div class="tags"><span class="tag">GLPI</span><span class="tag">Apache2 / MariaDB / PHP</span><span class="tag">SSH / SFTP</span><span class="tag">UltraVNC</span></div></div>
+</div>
+</section>
+
+<section id="projets">
+<h2>Projets</h2>
+<div class="grid">
+<div class="card"><h3>Maquette PEP’IN31 / Data-OZ</h3>
+<p>Infrastructure complète sur ferme Proxmox : pfSense, DMZ, Active Directory (AD DS, DNS, DHCP), serveur web et GLPI.</p>
+<div class="tags"><span class="tag">Proxmox</span><span class="tag">pfSense</span><span class="tag">AD</span><span class="tag">GLPI</span></div></div>
+<div class="card"><h3>Serveur web sécurisé en DMZ</h3>
+<p>Mise en place d’un serveur web (Apache2, MariaDB, PHP 8) en DMZ, certificats via autorité OpenSSL, SFTP chrooté et durcissement SSH.</p>
+<div class="tags"><span class="tag">DMZ</span><span class="tag">OpenSSL</span><span class="tag">SSH</span></div></div>
+<div class="card"><h3>Installation de GLPI 11</h3>
+<p>Déploiement de GLPI 11 sur Debian 13 avec compte rendu illustré, accès distant par SSH.</p>
+<div class="tags"><span class="tag">GLPI</span><span class="tag">Debian 13</span></div></div>
+<div class="card"><h3>Stratégies de groupe (GPO)</h3>
+<p>Étude du rebouclage (fusionner / remplacer) sur une maquette AD avec serveur de fichiers et postes Windows 11.</p>
+<div class="tags"><span class="tag">GPO</span><span class="tag">Windows 11</span></div></div>
+<div class="card"><h3>NAT et redirection de port</h3>
+<p>NAT dynamique en surcharge et NAT statique pour serveurs publics, réalisés sous Cisco Packet Tracer.</p>
+<div class="tags"><span class="tag">NAT</span><span class="tag">Packet Tracer</span></div></div>
+<div class="card"><h3>Ton prochain projet</h3>
+<p class="todo">[Copie une carte et remplace titre, description et tags. Ajoute un lien vers le compte rendu PDF.]</p></div>
+</div>
+</section>
+
+<section id="parcours">
+<h2>Parcours</h2>
+<ul class="tl">
+<li><strong>BTS SIO option SISR, en alternance</strong><br><small>[Établissement] · [années]</small></li>
+<li><strong>Entreprise d’accueil : [nom]</strong><br><small>[Missions principales : support, administration, projets…]</small></li>
+<li><strong>[Formation précédente]</strong><br><small>[Établissement] · [année]</small></li>
+</ul>
+</section>
+
+<section id="veille">
+<h2>Veille technologique</h2>
+<p><span class="todo">[Ton thème de veille, tes sources (flux RSS, newsletters, sites) et deux ou trois articles marquants avec un court commentaire.]</span></p>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="card">
+<p>Email : <a href="mailto:ton.email@exemple.fr" style="color:var(--accent)">ton.email@exemple.fr</a></p>
+<p>LinkedIn : <span class="todo">[lien]</span> · GitHub : <span class="todo">[lien]</span> · CV : <span class="todo">[lien PDF]</span></p>
+</div>
+</section>
+</main>
+
+<footer>© 2026 Maitre · Portfolio BTS SIO SISR</footer>
+
+<script>
+(function(){
+var root=document.documentElement;
+document.getElementById('theme').addEventListener('click',function(){
+var dark=root.getAttribute('data-theme')==='dark'||(root.getAttribute('data-theme')!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches);
+root.setAttribute('data-theme',dark?'light':'dark');
+});
+})();
+</script>
+</body>
+</html>
